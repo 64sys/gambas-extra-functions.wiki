@@ -1,6 +1,6 @@
 Welcome to the gambas-extra-functions wiki!
-![tools-header.jpg](tools-header.jpg)
-## Introducción
+![xxx](https://github.com/belmotek/gambas-extra-functions/blob/master/tools-header.jpg)
+
 GEF es una recopilación de funciones que en general son comunes a muchos proyectos de gambas. Esto permite agilizar y estandarizar la programación e intenta mejorar la colaboración en equipo.
 
 ## Como están organizadas las funciones.
