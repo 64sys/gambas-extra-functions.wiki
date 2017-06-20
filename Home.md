@@ -6,14 +6,16 @@ GEF es una recopilación de funciones que en general son comunes a muchos proyec
 ## Como están organizadas las funciones.
 Las funciones están contenidas en archivos .module y de acuerdo a la finalidad del proyecto en que se usen estas funciones aplicaran algunos de estos módulos u otros. por ejemplo si se hace un proyecto web o de terminal de ordenes este no podra usar MDesk.module puesto que este tiene funciones que trabajan con componentes de escritorio como gb.gui.
 
-==== gambas-extra-functions ====
-==== MData.module ====
+### gambas-extra-functions
+#### MData.module1. 
 ** DBSqlite ** //As Connection //
 ^ Nombre ^ Tipo ^
 | stxDB | String[] |
 | Opt.strMod | String |
 Inicia una base de datos o la crea y la inicia. Devuelve una conexion y como parametro de entrada requiere una matriz con los parametros de la base. Si la base de datos no existe, entonces crea una y la inicia.   ' Si la base de datos si existe, entonces puede hacer dos cosas, iniciarla o crear una copia de respaldo y crear una base nueva. stxDB contiene los paramentros de la base. 0 - DBHost. 1 - DBName. 2 - DBPath
 ** RecordNew ** //As Integer //
+
+
 ^ Nombre ^ Tipo ^
 | connDB | Connection |
 | strTable | String |
