@@ -1,5 +1,5 @@
-### gambas-extra-functions
-### MData.module
+== gambas-extra-functions
+=== MData.module
 *DBSqlite*  _As Connection_
 1. stxDB _String[]_
 2. Opt.strMod _String_
