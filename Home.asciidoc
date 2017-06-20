@@ -8,8 +8,8 @@ Las funciones están contenidas en archivos .module y de acuerdo a la finalidad 
 
 ## gambas-extra-functions
 ### MData.module
-* DBSqlite * _As Connection_
-. stxDB _String[]_
+* DBSqlite _As Connection_
+ stxDB _String[]_
 . Opt.strMod _String_
 . 
 Inicia una base de datos o la crea y la inicia. Devuelve una conexion y como parametro de entrada requiere una matriz con los parametros de la base. Si la base de datos no existe, entonces crea una y la inicia.   ' Si la base de datos si existe, entonces puede hacer dos cosas, iniciarla o crear una copia de respaldo y crear una base nueva. stxDB contiene los paramentros de la base. 0 - DBHost. 1 - DBName. 2 - DBPath
