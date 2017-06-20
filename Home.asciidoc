@@ -13,11 +13,11 @@ Las funciones están contenidas en archivos .module y de acuerdo a la finalidad 
 . Opt.strMod _String_
 . 
 Inicia una base de datos o la crea y la inicia. Devuelve una conexion y como parametro de entrada requiere una matriz con los parametros de la base. Si la base de datos no existe, entonces crea una y la inicia.   ' Si la base de datos si existe, entonces puede hacer dos cosas, iniciarla o crear una copia de respaldo y crear una base nueva. stxDB contiene los paramentros de la base. 0 - DBHost. 1 - DBName. 2 - DBPath
-*RecordNew*  __As Integer__
-1. connDB __Connection__
-2. strTable __String__
-3. stxDBFields __String[][]__
-4. stxValues __String[]__
+*RecordNew _As Integer_
+. connDB _Connection_
+. strTable _String_
+. stxDBFields _String[][]_
+. stxValues _String[]_
  Inserta un registro nuevo en la base de datos. Si este es insertado correctamente la funcion devuelve la clave de dicho registro, de lo contratio devuelve -1
 *RecordKey*  __As String__
 1. strTable __String__
