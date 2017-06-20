@@ -6,7 +6,7 @@ GEF es una recopilación de funciones que en general son comunes a muchos proyec
 ## Como están organizadas las funciones.
 Las funciones están contenidas en archivos .module y de acuerdo a la finalidad del proyecto en que se usen estas funciones aplicaran algunos de estos módulos u otros. por ejemplo si se hace un proyecto web o de terminal de ordenes este no podra usar MDesk.module puesto que este tiene funciones que trabajan con componentes de escritorio como gb.gui.
 
-==== gambas-extra-functions ====
+#### gambas-extra-functions
 ### MData.module
 *DBSqlite*  __As Connection__
 1. stxDB __String[]__
